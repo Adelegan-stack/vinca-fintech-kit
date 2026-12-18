@@ -1,0 +1,18 @@
+{
+  "name": "@vinca/fintech-kit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A shared design system containing design tokens and reusable UI components for fintech products, built by Vinca.",
+  "type": "module",
+  "scripts": {
+    "tokens": "style-dictionary build --config style-dictionary.config.mjs",
+    "clean": "node -e \"import('node:fs').then(fs => fs.rmSync('dist', { recursive: true, force: true }))\"",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "style-dictionary": "^4.4.0",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

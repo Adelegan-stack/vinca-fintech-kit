@@ -1,0 +1,10 @@
+{
+  "color": {
+    "background": {
+      "canvas": {
+        "$type": "color",
+        "$value": "#FFFFFF"
+      }
+    }
+  }
+}
