@@ -1,0 +1,128 @@
+{
+    "color": {
+        "neutral": {
+            "900": {"$value": "#1B2025", "$type": "color"},
+            "800": {"$value": "#31363C", "$type": "color"},
+            "700": {"$value": "#494D54", "$type": "color"},
+            "600": {"$value": "#5F646A", "$type": "color"},
+            "500": {"$value": "#767B81", "$type": "color"},
+            "400": {"$value": "#90969D", "$type": "color"},
+            "300": {"$value": "#AFB5BC", "$type": "color"},
+            "200": {"$value": "#CCD1D9", "$type": "color"},
+            "100": {"$value": "#E3E8F0", "$type": "color"},
+            "50": {"$value": "#F0F6FD", "$type": "color"},
+            "0": {"$value": "#FFFFFF", "$type": "color"}
+        },
+        "indigo": {
+            "900": {"$value": "#19154A", "$type": "color"},
+            "800": {"$value": "#2C2970", "$type": "color"},
+            "700": {"$value": "#413D99", "$type": "color"},
+            "600": {"$value": "#5552BC", "$type": "color"},
+            "500": {"$value": "#6A69DB", "$type": "color"},
+            "400": {"$value": "#8385FA", "$type": "color"},
+            "300": {"$value": "#A5ACFE", "$type": "color"},
+            "200": {"$value": "#C8CDFD", "$type": "color"},
+            "100": {"$value": "#E3E6FF", "$type": "color"},
+            "50": {"$value": "#F3F4FF", "$type": "color"}
+        },
+        "success": {
+            "900": {"$value": "#0F2601", "$type": "color"},
+            "800": {"$value": "#1E3F04", "$type": "color"},
+            "700": {"$value": "#2E5A07", "$type": "color"},
+            "600": {"$value": "#3A7401", "$type": "color"},
+            "500": {"$value": "#4C8E14", "$type": "color"},
+            "400": {"$value": "#64AB31", "$type": "color"},
+            "300": {"$value": "#8BC867", "$type": "color"},
+            "200": {"$value": "#B4E09D", "$type": "color"},
+            "100": {"$value": "#D7F1CA", "$type": "color"},
+            "50": {"$value": "#EDFAE6", "$type": "color"}
+        },
+        "red": {
+            "900": {"$value": "#420203", "$type": "color"},
+            "800": {"$value": "#6A0207", "$type": "color"},
+            "700": {"$value": "#910F13", "$type": "color"},
+            "600": {"$value": "#B32322", "$type": "color"},
+            "500": {"$value": "#D33B36", "$type": "color"},
+            "400": {"$value": "#F45A51", "$type": "color"},
+            "300": {"$value": "#FD9286", "$type": "color"},
+            "200": {"$value": "#FDC0B8", "$type": "color"},
+            "100": {"$value": "#FEE0DC", "$type": "color"},
+            "50": {"$value": "#FFF2F0", "$type": "color"}
+        },
+        "amber": {
+            "900": {"$value": "#2E1A01", "$type": "color"},
+            "800": {"$value": "#4C2E01", "$type": "color"},
+            "700": {"$value": "#6C4301", "$type": "color"},
+            "600": {"$value": "#895706", "$type": "color"},
+            "500": {"$value": "#A86B07", "$type": "color"},
+            "400": {"$value": "#CD8304", "$type": "color"},
+            "300": {"$value": "#EBA347", "$type": "color"},
+            "200": {"$value": "#FAC68B", "$type": "color"},
+            "100": {"$value": "#FEE3C4", "$type": "color"},
+            "50": {"$value": "#FFF3E6", "$type": "color"}
+        }
+    },
+    "space": {
+        "1": {"$value": "4px", "$type": "dimension"},
+        "2": {"$value": "8px", "$type": "dimension"},
+        "3": {"$value": "12px", "$type": "dimension"},
+        "4": {"$value": "16px", "$type": "dimension"},
+        "5": {"$value": "20px", "$type": "dimension"},
+        "6": {"$value": "24px", "$type": "dimension"},
+        "8": {"$value": "32px", "$type": "dimension"},
+        "10": {"$value": "40px", "$type": "dimension"},
+        "12": {"$value": "48px", "$type": "dimension"}
+    },
+    "size": {
+        "touch": {"$value": "48px", "$type": "dimension"},
+        "input": {"$value": "52px", "$type": "dimension"},
+        "icon": {
+            "sm": {"$value": "16px", "$type": "dimension"},
+            "md": {"$value": "20px", "$type": "dimension"},
+            "lg": {"$value": "24px", "$type": "dimension"}
+        }
+    },
+    "radius": {
+        "sm": {"$value": "4px", "$type": "dimension"},
+        "md": {"$value": "8px", "$type": "dimension"},
+        "lg": {"$value": "12px", "$type": "dimension"},
+        "xl": {"$value": "16px", "$type": "dimension"},
+        "full": {"$value": "999px", "$type": "dimension"}
+    },
+    "opacity": {
+        "disabled": {"$value": 0.4, "$type": "number"}
+    },
+    "font": {
+        "display": {"$value": ["Cormorant Garamond", "Georgia", "serif"], "$type": "fontFamily"},
+        "body": {"$value": ["Instrument Sans", "system-ui", "sans-serif"], "$type": "fontFamily"},
+        "weight": {
+            "regular": {"$value": 400, "$type": "fontWeight"},
+            "medium": {"$value": 500, "$type": "fontWeight"},
+            "semibold": {"$value": 600, "$type": "fontWeight"},
+            "bold": {"$value": 700, "$type": "fontWeight"}
+        },
+        "size": {
+            "12": {"$value": "12px", "$type": "dimension"},
+            "14": {"$value": "14px", "$type": "dimension"},
+            "16": {"$value": "16px", "$type": "dimension"},
+            "18": {"$value": "18px", "$type": "dimension"},
+            "22": {"$value": "22px", "$type": "dimension"},
+            "24": {"$value": "24px", "$type": "dimension"},
+            "28": {"$value": "28px", "$type": "dimension"},
+            "40": {"$value": "40px", "$type": "dimension"}
+        }
+    },
+    "line-height": {
+        "16": {"$value": "16px", "$type": "dimension"},
+        "20": {"$value": "20px", "$type": "dimension"},
+        "24": {"$value": "24px", "$type": "dimension"},
+        "28": {"$value": "28px", "$type": "dimension"},
+        "32": {"$value": "32px", "$type": "dimension"},
+        "36": {"$value": "36px", "$type": "dimension"},
+        "48": {"$value": "48px", "$type": "dimension"}
+    },
+    "letter-spacing": {
+        "tight": {"$value": "-0.01em", "$type": "dimension"},
+        "normal": {"$value": "0em", "$type": "dimension"}
+    }
+}
